@@ -1,0 +1,27 @@
+{
+    "companies": [
+
+      {
+        "company_id": 1,
+        "name": "Development",
+        "num_employees": 23,
+        "ongoing_projects": 2,
+        "industry": "Software"
+      },
+      {
+        "company_id": 2,
+        "name": "Construction KaT",
+        "num_employees": 23,
+        "ongoing_projects": 2,
+        "industry": "Software"
+      },
+      {
+        "company_id": 3,
+        "name": "UB Civil",
+        "num_employees": 23,
+        "ongoing_projects": 2,
+        "industry": "Software"
+      }
+    ]
+  }
+  
